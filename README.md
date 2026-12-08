@@ -104,5 +104,5 @@ Inspired by the idea of a clean, private device-info tool. DeviceLens is an inde
 ---
 
 <div align="center">
-Built with ☕ by <b>YOUR NAME</b> · ECE student, Bengaluru
+Built with ☕ by <b>Noor Mohammad</b> · ECE student, Bengaluru
 </div>
